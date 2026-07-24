@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatGoogleGenerativeAI(model = "gemini-3.6-flash")
+model = ChatGoogleGenerativeAI(model="gemini-3.6-flash")
 
 res = model.invoke("what is the capital of India?")
 
