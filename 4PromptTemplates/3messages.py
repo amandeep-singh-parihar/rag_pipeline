@@ -10,7 +10,7 @@ load_dotenv()
 model = ChatGoogleGenerativeAI(model="gemini-3.6-flash")
 
 messages = [
-    SystemMessage(content="You are a helpfull assistent"),
+    SystemMessage(content="You are a helpful assistent"),
     HumanMessage(content="Tell me about LangChain"),
 ]
 
