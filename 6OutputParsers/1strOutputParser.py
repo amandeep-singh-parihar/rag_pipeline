@@ -32,12 +32,12 @@ res2 = model.invoke(prompt2)
 print(res2.content)
 """
 
-# using string output parsers
+# using string output parsers you can use chain
 
 parser = StrOutputParser()
 
 chain = template1 | model | parser | template2 | model | parser
 
-res = chain.invoke({'topic': 'black hole'})
+res = chain.invoke({"topic": "black hole"})
 
 print(res)
