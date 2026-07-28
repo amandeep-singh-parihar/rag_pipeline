@@ -1,0 +1,25 @@
+## Vector Store
+
+o Typically refers to a lightweight library or service that focuses on storing vectors
+(embeddings) and performing similarity search.
+
+o May not include many traditional database features like transactions, rich query
+languages, or role-based access control.
+
+o Ideal for prototyping, smaller-scale applications
+
+o Examples: FAISS (where you store vectors and can query them by similarity, but you
+handle persistence and scaling separately).
+
+## Vector Database
+
+o A full-fledged database system designed to store and query vectors.
+
+o Offers additional "database-like" features:
+Distributed architecture for horizontal scaling
+. Durability and persistence (replication, backup/restore)
+· Metadata handling (schemas, filters)
+Potential for ACID or near-ACID guarantees
+Authentication/authorization and more advanced security
+
+o Geared for production environments with significant scaling, large datasets
