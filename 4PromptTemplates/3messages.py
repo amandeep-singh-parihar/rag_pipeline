@@ -16,6 +16,8 @@ messages = [
 
 result = model.invoke(messages)
 
-messages.append(AIMessage(content=result.text)) # this will be results.content in the case of ChatOpenAI
+messages.append(
+    AIMessage(content=result.text)
+)  # this will be results.content in the case of ChatOpenAI
 
 print(messages)
