@@ -11,7 +11,7 @@ load_dotenv()
 model = ChatOpenAI()
 # 1st prompt -> detailed prompt
 template1 = PromptTemplate(
-    template="write a detailed report on {topic}",
+    template="write a detailed report on the {topic}",
     input_variables=["topic"]
 )
 
