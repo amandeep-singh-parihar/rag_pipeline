@@ -9,7 +9,8 @@ os.system("cls")
 load_dotenv()
 
 prompt1 = PromptTemplate(
-    template="Generate a detailed report on {topic}", input_variables=["topic"]
+    template="Generate a detailed report on {topic}",
+    input_variables=["topic"]
 )
 
 prompt2 = PromptTemplate(

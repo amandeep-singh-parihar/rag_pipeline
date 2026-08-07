@@ -17,11 +17,7 @@ loader = PyPDFLoader("research.pdf")
 doc = loader.load()
 
 
-splitter = CharacterTextSplitter(
-    chunk_size=100,
-    chunk_overlap=0,
-    separator=""
-)
+splitter = CharacterTextSplitter(chunk_size=100, chunk_overlap=0, separator="")
 
 
 res = splitter.split_documents(doc)

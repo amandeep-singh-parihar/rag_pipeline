@@ -19,10 +19,7 @@ advancements in technology here on Earth. Satellite communications, GPS, and eve
 imaging techniques trace their roots back to innovations driven by space programs.
 """
 
-splitter = RecursiveCharacterTextSplitter(
-    chunk_size=25,
-    chunk_overlap=0
-)
+splitter = RecursiveCharacterTextSplitter(chunk_size=25, chunk_overlap=0)
 
 # chunks = splitter.split_text(text)
 
@@ -30,4 +27,3 @@ chunks = splitter.split_documents(doc)
 
 
 print(chunks)
-

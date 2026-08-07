@@ -28,9 +28,7 @@ else:
 """
 
 splitter = RecursiveCharacterTextSplitter.from_language(
-    language=Language.PYTHON,
-    chunk_size=300,
-    chunk_overlap=0
+    language=Language.PYTHON, chunk_size=300, chunk_overlap=0
 )
 
 chunks = splitter.split_text(text)

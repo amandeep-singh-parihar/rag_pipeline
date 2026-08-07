@@ -14,8 +14,8 @@ import os
 
 os.system("cls")
 
-url = 'https://en.wikipedia.org/wiki/Game_of_Thrones'
-loader = WebBaseLoader(url) # can pass list of urls
+url = "https://en.wikipedia.org/wiki/Game_of_Thrones"
+loader = WebBaseLoader(url)  # can pass list of urls
 
 docs = loader.load()
 print(docs[0].page_content)

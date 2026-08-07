@@ -30,10 +30,9 @@ prompt3 = PromptTemplate(
 
 parser = StrOutputParser()
 
-parallel_chain = RunnableParallel({
-    'notes': prompt1 | model1 | parser,
-    'quiz': prompt2 | model2 | parser
-})
+parallel_chain = RunnableParallel(
+    {"notes": prompt1 | model1 | parser, "quiz": prompt2 | model2 | parser}
+)
 
 merge_chain = prompt3 | model1 | parser
 
@@ -60,5 +59,6 @@ SVMs do not directly provide probability estimates, these are calculated using a
 
 The support vector machines in scikit-learn support both dense (numpy.ndarray and convertible to that by numpy.asarray) and sparse (any scipy.sparse) sample vectors as input. However, to use an SVM to make predictions for sparse data, it must have been fit on such data. For optimal performance, use C-ordered numpy.ndarray (dense) or scipy.sparse.csr_matrix (sparse) with dtype=float64.
 """
-res = chain.invoke({"text":text})
+
+res = chain.invoke({"text": text})
 print(res)

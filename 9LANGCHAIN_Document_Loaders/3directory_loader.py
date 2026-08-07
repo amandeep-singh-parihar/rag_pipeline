@@ -3,18 +3,13 @@ import os
 
 os.system("cls")
 
-loader = DirectoryLoader(
-    path="pdfs",
-    glob="*.pdf",
-    loader_cls=PyPDFLoader
-)
+loader = DirectoryLoader(path="pdfs", glob="*.pdf", loader_cls=PyPDFLoader)
 
 
 docs = loader.lazy_load()
 
 for document in docs:
     print(document.metadata)
-
 
 
 """

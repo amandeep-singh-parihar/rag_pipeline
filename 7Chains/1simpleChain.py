@@ -9,7 +9,7 @@ os.system("cls")
 load_dotenv()
 
 prompt = PromptTemplate(
-    template="generate 5 interesting fact about {topic}",
+    template="generate 5 interesting fact about '{topic}'",
     input_variables=["topic"]
 )
 
@@ -23,4 +23,4 @@ res = chain.invoke({"topic": "light"})
 # print(res)
 
 # this will give a graph look of the chain
-# chain.get_graph().print_ascii() 
+# chain.get_graph().print_ascii()
